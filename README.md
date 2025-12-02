@@ -68,6 +68,3 @@ Relatório_Final_Penteste.pdf – Documento completo do trabalho final.
 Paulo Douglas Wanderley Bezerra
 Estudante de Cybersegurança – Vai na Web / CyberSec
 Contato: paulodouglas95@hotmail.com
-✔ instruções para formatação do PDF
-✔ sugestões de badges para o GitHub
-✔ imagem de capa para o repositório
